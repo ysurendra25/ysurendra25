@@ -29,10 +29,10 @@
 name: Yerrappa Surendra
 role: Java Full Stack Developer
 location: Bengaluru, Karnataka, India
-education: B.Tech CSE @ JNTUA (2025) | CGPA: 7.2/10
+education: B.Tech CSE @ JNTUA (2025) | CGPA: 7.6/10
 experience: Intern @ Kodnest & Rooman Technologies
 currently_learning: Microservices & Cloud Deployment
-dsa_problems_solved: 100+ in Java 🧠
+dsa_problems_solved: 200+ in Java 🧠
 open_to_work: true ✅
 ```
 
